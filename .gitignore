@@ -1,0 +1,16 @@
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 편집기 / 编辑器
+.vscode/
+.idea/
+
+# 의존성·빌드 산출물 / 依赖与构建产物
+node_modules/
+dist/
+
+# 로그·임시 파일 / 日志与临时文件
+*.log
+_verify/

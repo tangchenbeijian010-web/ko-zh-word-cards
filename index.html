@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="한국어와 중국어를 함께 배우는 단어 카드 웹앱 / 韩中双语单词卡学习应用" />
+  <title>한중 단어 카드 / 韩中单词卡</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">한<span>中</span></div>
+      <div class="brand-text">
+        <h1>
+          <span class="txt-ko">한중 단어 카드</span>
+          <span class="sep">/</span>
+          <span class="txt-zh">韩中单词卡</span>
+        </h1>
+        <p class="tagline">
+          <span class="txt-ko">매일 10분, 두 언어를 함께</span>
+          <span class="sep">·</span>
+          <span class="txt-zh">每天十分钟，韩语中文一起学</span>
+        </p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button id="ttsToggle" class="icon-btn" type="button" title="발음 듣기 / 发音" aria-label="발음 듣기 / 发音">
+        <span class="icon-on">🔊</span><span class="icon-off">🔇</span>
+      </button>
+      <button id="themeToggle" class="icon-btn" type="button" title="테마 / 主题" aria-label="테마 / 主题">
+        <span class="icon-light">🌙</span><span class="icon-dark">☀️</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="메뉴 / 菜单">
+    <button class="tab active" type="button" data-view="home" role="tab" aria-selected="true">
+      <span class="txt-ko">홈</span><span class="sep">/</span><span class="txt-zh">首页</span>
+    </button>
+    <button class="tab" type="button" data-view="cards" role="tab" aria-selected="false">
+      <span class="txt-ko">카드 학습</span><span class="sep">/</span><span class="txt-zh">卡片学习</span>
+    </button>
+    <button class="tab" type="button" data-view="quiz" role="tab" aria-selected="false">
+      <span class="txt-ko">퀴즈</span><span class="sep">/</span><span class="txt-zh">测验</span>
+    </button>
+    <button class="tab" type="button" data-view="list" role="tab" aria-selected="false">
+      <span class="txt-ko">단어장</span><span class="sep">/</span><span class="txt-zh">单词表</span>
+    </button>
+  </nav>
+
+  <main id="app" class="app"></main>
+
+  <footer class="site-footer">
+    <p>
+      <span class="txt-ko">학습 기록은 이 브라우저에만 저장됩니다.</span>
+      <span class="sep">/</span>
+      <span class="txt-zh">学习记录仅保存在本浏览器中。</span>
+    </p>
+    <p class="footnote">
+      <span class="txt-ko">AI 바이브 코딩으로 제작</span>
+      <span class="sep">·</span>
+      <span class="txt-zh">由 AI 氛围编程制作</span>
+    </p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
